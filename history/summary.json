@@ -24,20 +24,20 @@
     "url": "https://bsbprimedemo.bsbinfotrade.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/bsbprimedemo.bsbinfotrade.com.ico",
     "slug": "demo-bsb-admin-panel-mobile-ap-is",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
-    "time": 1021,
-    "timeDay": 908,
-    "timeWeek": 845,
-    "timeMonth": 898,
-    "timeYear": 1021,
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "98.27%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.94%",
+    "uptimeYear": "99.98%",
+    "time": 1027,
+    "timeDay": 1199,
+    "timeWeek": 939,
+    "timeMonth": 925,
+    "timeYear": 1027,
     "dailyMinutesDown": {
       "2026-07-24": 12,
-      "2026-12-07": 0
+      "2026-12-07": 25
     }
   },
   {
