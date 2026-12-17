@@ -13,7 +13,7 @@
     "time": 1013,
     "timeDay": 940,
     "timeWeek": 890,
-    "timeMonth": 949,
+    "timeMonth": 954,
     "timeYear": 1013,
     "dailyMinutesDown": {
       "2026-07-24": 12
@@ -33,7 +33,7 @@
     "time": 1024,
     "timeDay": 903,
     "timeWeek": 977,
-    "timeMonth": 947,
+    "timeMonth": 952,
     "timeYear": 1024,
     "dailyMinutesDown": {
       "2026-07-24": 12,
@@ -54,7 +54,7 @@
     "time": 1552,
     "timeDay": 1146,
     "timeWeek": 1198,
-    "timeMonth": 1186,
+    "timeMonth": 1184,
     "timeYear": 1552,
     "dailyMinutesDown": {
       "2026-07-25": 59,
@@ -75,7 +75,7 @@
     "time": 791,
     "timeDay": 892,
     "timeWeek": 864,
-    "timeMonth": 831,
+    "timeMonth": 832,
     "timeYear": 791,
     "dailyMinutesDown": {
       "2026-08-11": 10
@@ -86,17 +86,19 @@
     "url": "https://api-taskscheduler.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api-taskscheduler.bsbinfotrade.com.ico",
     "slug": "task-scheduler",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1550,
-    "timeDay": 17054,
-    "timeWeek": 10094,
-    "timeMonth": 4208,
-    "timeYear": 1550,
-    "dailyMinutesDown": {}
+    "time": 1896,
+    "timeDay": 22505,
+    "timeWeek": 13375,
+    "timeMonth": 5746,
+    "timeYear": 1896,
+    "dailyMinutesDown": {
+      "2026-12-17": 0
+    }
   }
 ]
