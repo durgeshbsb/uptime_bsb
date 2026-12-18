@@ -4,19 +4,20 @@
     "url": "https://bsbprime.bsbinfotrade.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/bsbprime.bsbinfotrade.com.ico",
     "slug": "bsb-admin-panel-mobile-ap-is",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 1012,
     "timeDay": 835,
-    "timeWeek": 877,
+    "timeWeek": 889,
     "timeMonth": 957,
     "timeYear": 1012,
     "dailyMinutesDown": {
-      "2026-07-24": 12
+      "2026-07-24": 12,
+      "2026-12-18": 5
     }
   },
   {
@@ -24,20 +25,21 @@
     "url": "https://bsbprimedemo.bsbinfotrade.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/bsbprimedemo.bsbinfotrade.com.ico",
     "slug": "demo-bsb-admin-panel-mobile-ap-is",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.98%",
     "time": 1023,
     "timeDay": 823,
-    "timeWeek": 960,
+    "timeWeek": 978,
     "timeMonth": 953,
     "timeYear": 1023,
     "dailyMinutesDown": {
       "2026-07-24": 12,
-      "2026-12-07": 25
+      "2026-12-07": 25,
+      "2026-12-18": 4
     }
   },
   {
@@ -53,7 +55,7 @@
     "uptimeYear": "99.93%",
     "time": 1551,
     "timeDay": 1251,
-    "timeWeek": 1195,
+    "timeWeek": 1173,
     "timeMonth": 1184,
     "timeYear": 1551,
     "dailyMinutesDown": {
@@ -66,19 +68,20 @@
     "url": "https://backend.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/backend.bsbinfotrade.com.ico",
     "slug": "backend-node-js",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.99%",
     "time": 791,
     "timeDay": 754,
-    "timeWeek": 852,
+    "timeWeek": 861,
     "timeMonth": 833,
     "timeYear": 791,
     "dailyMinutesDown": {
-      "2026-08-11": 10
+      "2026-08-11": 10,
+      "2026-12-18": 2
     }
   },
   {
@@ -86,19 +89,19 @@
     "url": "https://api-taskscheduler.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api-taskscheduler.bsbinfotrade.com.ico",
     "slug": "task-scheduler",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2213,
     "timeDay": 15755,
-    "timeWeek": 13884,
+    "timeWeek": 14614,
     "timeMonth": 6706,
     "timeYear": 2213,
     "dailyMinutesDown": {
-      "2026-12-18": 7
+      "2026-12-18": 0
     }
   }
 ]
