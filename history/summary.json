@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 1082,
-    "timeDay": 6651,
-    "timeWeek": 2169,
-    "timeMonth": 1318,
+    "timeDay": 985,
+    "timeWeek": 2176,
+    "timeMonth": 1308,
     "timeYear": 1082,
     "dailyMinutesDown": {
       "2026-07-24": 12
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.98%",
-    "time": 1021,
-    "timeDay": 862,
-    "timeWeek": 952,
-    "timeMonth": 951,
-    "timeYear": 1021,
+    "time": 1020,
+    "timeDay": 1008,
+    "timeWeek": 951,
+    "timeMonth": 953,
+    "timeYear": 1020,
     "dailyMinutesDown": {
       "2026-07-24": 12,
       "2026-12-07": 25
@@ -52,7 +52,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 1549,
-    "timeDay": 1119,
+    "timeDay": 0,
     "timeWeek": 1164,
     "timeMonth": 1183,
     "timeYear": 1549,
@@ -72,11 +72,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 791,
-    "timeDay": 825,
+    "time": 792,
+    "timeDay": 956,
     "timeWeek": 861,
-    "timeMonth": 836,
-    "timeYear": 791,
+    "timeMonth": 839,
+    "timeYear": 792,
     "dailyMinutesDown": {
       "2026-08-11": 10
     }
@@ -88,17 +88,15 @@
     "slug": "task-scheduler",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2517,
-    "timeDay": 20603,
-    "timeWeek": 14791,
-    "timeMonth": 7628,
-    "timeYear": 2517,
-    "dailyMinutesDown": {
-      "2026-12-19": 2
-    }
+    "time": 2508,
+    "timeDay": 20530,
+    "timeWeek": 14797,
+    "timeMonth": 7483,
+    "timeYear": 2508,
+    "dailyMinutesDown": {}
   }
 ]
