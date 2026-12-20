@@ -86,19 +86,19 @@
     "url": "https://api-taskscheduler.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api-taskscheduler.bsbinfotrade.com.ico",
     "slug": "task-scheduler",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 2672,
-    "timeDay": 16275,
-    "timeWeek": 15527,
-    "timeMonth": 8153,
-    "timeYear": 2672,
+    "time": 2702,
+    "timeDay": 13519,
+    "timeWeek": 15213,
+    "timeMonth": 8150,
+    "timeYear": 2702,
     "dailyMinutesDown": {
-      "2026-12-20": 0
+      "2026-12-20": 3
     }
   }
 ]
