@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 1078,
-    "timeDay": 965,
-    "timeWeek": 2073,
-    "timeMonth": 1306,
-    "timeYear": 1078,
+    "time": 1076,
+    "timeDay": 919,
+    "timeWeek": 2047,
+    "timeMonth": 1292,
+    "timeYear": 1076,
     "dailyMinutesDown": {
       "2026-07-24": 12
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.98%",
     "time": 1017,
-    "timeDay": 886,
-    "timeWeek": 891,
-    "timeMonth": 948,
+    "timeDay": 885,
+    "timeWeek": 871,
+    "timeMonth": 946,
     "timeYear": 1017,
     "dailyMinutesDown": {
       "2026-07-24": 12,
@@ -52,9 +52,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 1545,
-    "timeDay": 1228,
-    "timeWeek": 1181,
-    "timeMonth": 1189,
+    "timeDay": 1336,
+    "timeWeek": 1225,
+    "timeMonth": 1199,
     "timeYear": 1545,
     "dailyMinutesDown": {
       "2026-07-25": 59,
@@ -73,9 +73,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 793,
-    "timeDay": 784,
-    "timeWeek": 854,
-    "timeMonth": 837,
+    "timeDay": 791,
+    "timeWeek": 845,
+    "timeMonth": 836,
     "timeYear": 793,
     "dailyMinutesDown": {
       "2026-08-11": 10
@@ -92,11 +92,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 3748,
-    "timeDay": 9748,
-    "timeWeek": 15719,
-    "timeMonth": 10581,
-    "timeYear": 3748,
+    "time": 3733,
+    "timeDay": 8919,
+    "timeWeek": 15711,
+    "timeMonth": 10418,
+    "timeYear": 3733,
     "dailyMinutesDown": {}
   },
   {
@@ -104,19 +104,19 @@
     "url": "https://api-mis.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api-mis.bsbinfotrade.com.ico",
     "slug": "mis-report",
-    "status": "down",
-    "uptime": "18.78%",
-    "uptimeDay": "18.78%",
-    "uptimeWeek": "18.78%",
-    "uptimeMonth": "18.78%",
-    "uptimeYear": "18.78%",
-    "time": 829,
-    "timeDay": 829,
-    "timeWeek": 829,
-    "timeMonth": 829,
-    "timeYear": 829,
+    "status": "up",
+    "uptime": "0.79%",
+    "uptimeDay": "0.79%",
+    "uptimeWeek": "0.79%",
+    "uptimeMonth": "0.79%",
+    "uptimeYear": "0.79%",
+    "time": 835,
+    "timeDay": 835,
+    "timeWeek": 835,
+    "timeMonth": 835,
+    "timeYear": 835,
     "dailyMinutesDown": {
-      "2026-12-23": 1
+      "2026-12-23": 51
     }
   }
 ]
