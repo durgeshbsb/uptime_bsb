@@ -65,6 +65,15 @@ sites:
       - 302
     headers:
       - "User-Agent: Mozilla/5.0 (compatible; BSB-Upptime/1.0)"
+  - name: MIS Report
+    url: https://api-mis.bsbinfotrade.com/
+    maxResponseTime: 30000
+    expectedStatusCodes:
+      - 200
+      - 301
+      - 302
+    headers:
+      - "User-Agent: Mozilla/5.0 (compatible; BSB-Upptime/1.0)"
 
 
 
