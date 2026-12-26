@@ -13,7 +13,7 @@
     "time": 1072,
     "timeDay": 804,
     "timeWeek": 898,
-    "timeMonth": 1281,
+    "timeMonth": 1288,
     "timeYear": 1072,
     "dailyMinutesDown": {
       "2026-07-24": 12
@@ -33,7 +33,7 @@
     "time": 1015,
     "timeDay": 843,
     "timeWeek": 919,
-    "timeMonth": 940,
+    "timeMonth": 942,
     "timeYear": 1015,
     "dailyMinutesDown": {
       "2026-07-24": 12,
@@ -54,7 +54,7 @@
     "time": 1539,
     "timeDay": 1231,
     "timeWeek": 1222,
-    "timeMonth": 1191,
+    "timeMonth": 1197,
     "timeYear": 1539,
     "dailyMinutesDown": {
       "2026-07-25": 59,
@@ -75,7 +75,7 @@
     "time": 794,
     "timeDay": 994,
     "timeWeek": 846,
-    "timeMonth": 836,
+    "timeMonth": 839,
     "timeYear": 794,
     "dailyMinutesDown": {
       "2026-08-11": 10
@@ -86,18 +86,20 @@
     "url": "https://api-taskscheduler.bsbinfotrade.com/",
     "icon": "https://icons.duckduckgo.com/ip3/api-taskscheduler.bsbinfotrade.com.ico",
     "slug": "task-scheduler",
-    "status": "up",
+    "status": "degraded",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 4260,
-    "timeDay": 21340,
-    "timeWeek": 16225,
-    "timeMonth": 11414,
-    "timeYear": 4260,
-    "dailyMinutesDown": {}
+    "time": 4529,
+    "timeDay": 27660,
+    "timeWeek": 16737,
+    "timeMonth": 12284,
+    "timeYear": 4529,
+    "dailyMinutesDown": {
+      "2026-12-26": 0
+    }
   },
   {
     "name": "MIS Report",
@@ -105,11 +107,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api-mis.bsbinfotrade.com.ico",
     "slug": "mis-report",
     "status": "up",
-    "uptime": "98.72%",
+    "uptime": "98.80%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.72%",
-    "uptimeMonth": "98.72%",
-    "uptimeYear": "98.72%",
+    "uptimeWeek": "98.80%",
+    "uptimeMonth": "98.80%",
+    "uptimeYear": "98.80%",
     "time": 797,
     "timeDay": 767,
     "timeWeek": 797,
