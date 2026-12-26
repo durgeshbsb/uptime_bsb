@@ -1,7 +1,7 @@
 url: https://api-taskscheduler.bsbinfotrade.com/
-status: degraded
+status: up
 code: 200
-responseTime: 48062
-lastUpdated: 2026-12-26T09:50:20.322Z
+responseTime: 1490
+lastUpdated: 2026-12-26T09:51:30.672Z
 startTime: 2026-07-24T15:53:54.149Z
 generator: Upptime <https://github.com/upptime/upptime>
